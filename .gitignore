@@ -1,0 +1,6 @@
+# Backups generados por Omarchy
+*.bak.*
+*.bak
+
+# Archivos de estado local
+.DS_Store

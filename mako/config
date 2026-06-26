@@ -1,0 +1,12 @@
+include=~/.config/omarchy/current/theme/mako.ini
+
+default-timeout=5000
+
+[urgency=low]
+default-timeout=3000
+
+[urgency=critical]
+default-timeout=0
+
+[app-name=Spotify]
+default-timeout=2000
